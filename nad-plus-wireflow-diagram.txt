@@ -1,0 +1,234 @@
+# NAD+ Product Page - Functional Wireflow Diagram
+
+## User Journey Flow (ASCII Notation)
+
+```
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                                USER ENTRY POINT                                │
+│                              (Landing on Product Page)                         │
+└─────────────────────────────────────────────────────────────────────────────────┘
+                                        │
+                                        ▼
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                              HERO SECTION                                      │
+│  ┌─────────────────┐    ┌─────────────────────────────────────────────────┐    │
+│  │ Product Image   │    │ Product Name: NAD+                              │    │
+│  │ Placeholder     │    │ Tagline: "Your body's natural energy spark"     │    │
+│  │                 │    │ Price: $49.99                                   │    │
+│  │                 │    │                                                 │    │
+│  │                 │    │ [BUY NOW] [LEARN MORE]                          │    │
+│  └─────────────────┘    └─────────────────────────────────────────────────┘    │
+└─────────────────────────────────────────────────────────────────────────────────┘
+                                        │
+                    ┌───────────────────┼───────────────────┐
+                    │                   │                   │
+                    ▼                   ▼                   ▼
+        ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+        │ (Scroll Down)   │    │ (Click Buy Now) │    │ (Click Learn    │
+        │                 │    │                 │    │  More)          │
+        └─────────────────┘    └─────────────────┘    └─────────────────┘
+                    │                   │                   │
+                    ▼                   ▼                   ▼
+        ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+        │ KEY BENEFITS    │    │ CHECKOUT PAGE   │    │ PRODUCT DETAILS │
+        │ SECTION         │    │                 │    │ POPUP/OVERLAY   │
+        │                 │    │ [Payment Form]  │    │                 │
+        │ [4 Benefit      │    │ [Shipping Info] │    │ [Ingredients]   │
+        │  Cards]         │    │ [Order Review]  │    │ [Dosage Info]   │
+        │                 │    │                 │    │ [FAQ]           │
+        └─────────────────┘    └─────────────────┘    └─────────────────┘
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ (Scroll Down)   │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ HOW IT WORKS    │             │                   │
+        │ SECTION         │             │                   │
+        │                 │             │                   │
+        │ [Step 1: Absorb]│             │                   │
+        │ [Step 2: Repair]│             │                   │
+        │ [Step 3: Energize]            │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ (Scroll Down)   │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ TESTIMONIALS    │             │                   │
+        │ SECTION         │             │                   │
+        │                 │             │                   │
+        │ [Customer       │             │                   │
+        │  Review 1]      │             │                   │
+        │ [Customer       │             │                   │
+        │  Review 2]      │             │                   │
+        │ [Customer       │             │                   │
+        │  Review 3]      │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ (Scroll Down)   │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ SCIENCE BEHIND  │             │                   │
+        │ NAD+ SECTION    │             │                   │
+        │                 │             │                   │
+        │ [Molecule       │             │                   │
+        │  Illustration]  │             │                   │
+        │ [Research Info] │             │                   │
+        │ [Learn More]    │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ (Click "Learn   │             │                   │
+        │  More")         │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ DEDICATED       │             │                   │
+        │ SCIENCE PAGE    │             │                   │
+        │                 │             │                   │
+        │ [Detailed       │             │                   │
+        │  Research]      │             │                   │
+        │ [Clinical       │             │                   │
+        │  Studies]       │             │                   │
+        │ [Back to        │             │                   │
+        │  Product]       │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ (Click "Back to │             │                   │
+        │  Product")      │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ COMPARISON      │             │                   │
+        │ SECTION         │             │                   │
+        │                 │             │                   │
+        │ [NAD+ vs Other  │             │                   │
+        │  Brands Table]  │             │                   │
+        │ [Buy Now]       │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ (Click "Buy     │             │                   │
+        │  Now")          │             │                   │
+        └─────────────────┘             │                   │
+                    │                   │                   │
+                    ▼                   │                   │
+        ┌─────────────────┐             │                   │
+        │ CHECKOUT PAGE   │◄────────────┘                   │
+        │                 │                                 │
+        │ [Payment Form]  │                                 │
+        │ [Shipping Info] │                                 │
+        │ [Order Review]  │                                 │
+        │ [Place Order]   │                                 │
+        └─────────────────┘                                 │
+                    │                                       │
+                    ▼                                       │
+        ┌─────────────────┐                                 │
+        │ (Click "Place   │                                 │
+        │  Order")        │                                 │
+        └─────────────────┘                                 │
+                    │                                       │
+                    ▼                                       │
+        ┌─────────────────┐                                 │
+        │ ORDER           │                                 │
+        │ CONFIRMATION    │                                 │
+        │ PAGE            │                                 │
+        │                 │                                 │
+        │ [Order Number]  │                                 │
+        │ [Tracking Info] │                                 │
+        │ [Continue       │                                 │
+        │  Shopping]      │                                 │
+        └─────────────────┘                                 │
+                                                           │
+                                                           ▼
+        ┌─────────────────────────────────────────────────────────────────┐
+        │                        FOOTER SECTION                           │
+        │                                                                 │
+        │ [Company Links] [Customer Care] [Legal] [Social Media]         │
+        │                                                                 │
+        │ [Subscribe for Updates] [Email Input] [Subscribe Button]       │
+        └─────────────────────────────────────────────────────────────────┘
+                                                           │
+                                                           ▼
+        ┌─────────────────────────────────────────────────────────────────┐
+        │                SUBSCRIPTION CONFIRMATION POPUP                 │
+        │                                                                 │
+        │ "Thank you for subscribing! Check your email for confirmation." │
+        │                                                                 │
+        │ [Close] [Manage Preferences]                                    │
+        └─────────────────────────────────────────────────────────────────┘
+```
+
+## Alternative User Flows (Secondary Paths)
+
+```
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                              ALTERNATIVE FLOWS                                 │
+└─────────────────────────────────────────────────────────────────────────────────┘
+
+1. QUICK PURCHASE FLOW:
+   Hero Section → (Click Buy Now) → Checkout Page → Order Confirmation
+
+2. RESEARCH-HEAVY FLOW:
+   Hero Section → (Click Learn More) → Product Details → Science Page → 
+   (Back to Product) → (Click Buy Now) → Checkout Page
+
+3. SOCIAL PROOF FLOW:
+   Hero Section → (Scroll to Testimonials) → (Read Reviews) → 
+   (Scroll to Comparison) → (Click Buy Now) → Checkout Page
+
+4. SUBSCRIPTION FLOW:
+   Any Section → (Scroll to Footer) → (Click Subscribe) → 
+   Subscription Confirmation Popup
+
+5. MOBILE-SPECIFIC FLOW:
+   Hero Section → (Swipe Down) → Benefits → (Swipe Down) → 
+   How It Works → (Swipe Down) → Testimonials → (Swipe Down) → 
+   Science → (Swipe Down) → Comparison → (Click Buy Now) → Checkout
+```
+
+## Flow Legend
+
+```
+→  Primary user action flow
+↷  Secondary/optional flow
+┌─┐ Section/Page container
+│ │ Content area
+└─┘ Section/Page end
+
+Action Labels:
+- (Scroll Down) = User scrolls to next section
+- (Click Buy Now) = User clicks primary CTA button
+- (Click Learn More) = User clicks secondary CTA button
+- (Read Reviews) = User engages with testimonials
+- (Click Subscribe) = User subscribes to newsletter
+- (Place Order) = User completes purchase
+```
+
+## Key Interaction Points
+
+1. **Entry Point**: User lands on Hero Section
+2. **Primary CTA**: "Buy Now" buttons lead to checkout
+3. **Secondary CTA**: "Learn More" buttons show additional info
+4. **Scroll Navigation**: Natural progression through sections
+5. **Trust Building**: Testimonials and science sections build confidence
+6. **Conversion**: Multiple "Buy Now" opportunities throughout journey
+7. **Retention**: Newsletter signup for future engagement
+
+This wireflow demonstrates the complete user journey from initial landing to purchase completion, with multiple conversion paths and trust-building elements strategically placed throughout the experience.

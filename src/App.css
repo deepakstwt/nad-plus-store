@@ -1,0 +1,377 @@
+/* Additional App-specific styles */
+.App {
+  min-height: 100vh;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus states for accessibility */
+.btn:focus,
+input:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+/* Loading animation for interactive elements */
+.btn:active {
+  transform: translateY(1px);
+}
+
+/* Hover effects for cards */
+.benefit-card:hover,
+.testimonial:hover,
+.step:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+/* Animation for modal */
+.modal {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { 
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to { 
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Quantity selector styling */
+.quantity-selector {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.quantity-selector button {
+  background-color: #f8f9fa;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.quantity-selector button:hover {
+  background-color: #e9ecef;
+}
+
+.quantity-selector span {
+  padding: 8px 16px;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  min-width: 40px;
+  text-align: center;
+}
+
+/* Email input styling */
+input[type="email"] {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+input[type="email"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.25);
+}
+
+/* Responsive improvements */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  
+  .hero .tagline {
+    font-size: 1rem;
+  }
+  
+  .price {
+    font-size: 1.5rem;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+  
+  .steps {
+    flex-direction: column;
+  }
+  
+  .step {
+    margin: 10px 0;
+  }
+  
+  .comparison-table {
+    font-size: 0.8rem;
+  }
+  
+  .comparison-table th,
+  .comparison-table td {
+    padding: 8px 4px;
+  }
+  
+  input[type="email"] {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  .modal-content {
+    width: 95%;
+    margin: 10% auto;
+  }
+}
+
+/* Floating Quiz Button */
+.quiz-floating-btn {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  }
+  50% {
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4), 0 0 0 10px rgba(102, 126, 234, 0.1);
+  }
+  100% {
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  }
+}
+
+.quiz-floating-btn:hover {
+  animation: none;
+}
+
+/* Mobile responsive for floating button */
+@media (max-width: 768px) {
+  .quiz-floating-btn {
+    width: 60px !important;
+    height: 60px !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    font-size: 10px !important;
+  }
+  
+  .quiz-floating-btn div:first-child {
+    font-size: 18px !important;
+  }
+  
+  .quiz-floating-btn div:last-child {
+    font-size: 8px !important;
+  }
+}
+
+/* Researchers Section Styles */
+.researchers-intro {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 0 20px;
+}
+
+.researchers-intro p {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.researchers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.researcher-card {
+  background: #f8f9fa;
+  border-radius: 20px;
+  padding: 25px;
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.researcher-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-color: #667eea;
+}
+
+.researcher-image {
+  margin-bottom: 20px;
+}
+
+.researcher-info h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.researcher-title {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.researcher-credentials {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.researcher-quote {
+  background: white;
+  padding: 15px;
+  border-radius: 16px;
+  border-left: 4px solid #667eea;
+  font-style: italic;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.research-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  margin: 50px 0;
+  padding: 40px;
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+  border-radius: 24px;
+  border: 1px solid #e3f2fd;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #667eea;
+  margin-bottom: 8px;
+  line-height: 1;
+}
+
+.stat-label {
+  color: #666;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.research-cta {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.research-cta .btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.research-cta .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive Design for Researchers Section */
+@media (max-width: 768px) {
+  .researchers-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .researcher-card {
+    padding: 20px;
+  }
+  
+  .research-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 30px 20px;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .researcher-credentials {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .research-stats {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 25px 15px;
+  }
+  
+  .stat-number {
+    font-size: 1.8rem;
+  }
+  
+  .researcher-card {
+    padding: 15px;
+  }
+  
+  .researcher-info h3 {
+    font-size: 1.1rem;
+  }
+  
+  .researcher-title {
+    font-size: 0.9rem;
+  }
+}
+
+/* Print styles */
+@media print {
+  .btn,
+  .quiz-floating-btn {
+    display: none !important;
+  }
+  
+  .wireframe-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
