@@ -3,12 +3,14 @@ import './App.css';
 import ProductCarousel from './components/ProductCarousel';
 import HeroCarousel from './components/HeroCarousel';
 import HealthQuiz from './components/HealthQuiz';
+import SubscriptionPlan from './components/SubscriptionPlan';
 
 function App() {
   const [quantity, setQuantity] = useState(1);
   const [email, setEmail] = useState('');
   const [showQuiz, setShowQuiz] = useState(false);
   const [quizResult, setQuizResult] = useState(null);
+  const [showSubscription, setShowSubscription] = useState(false);
 
   const handleBuyNow = () => {
     alert('Checkout Page - Payment Form, Shipping Info, Order Review');
@@ -37,6 +39,15 @@ function App() {
 
   const handleQuizClose = () => {
     setShowQuiz(false);
+  };
+
+  const handleSubscriptionSubscribe = (subscriptionData) => {
+    alert(`Subscription Confirmed!\nPlan: ${subscriptionData.plan}\nPrice: $${subscriptionData.price} ${subscriptionData.cycle}\nSavings: ${subscriptionData.savings}%`);
+    setShowSubscription(false);
+  };
+
+  const handleSubscriptionClose = () => {
+    setShowSubscription(false);
   };
 
   return (
@@ -102,7 +113,7 @@ function App() {
       <div className="container">
         {/* Breadcrumb */}
         <div className="wireframe-box">
-          <p>Home > Supplements > NAD+</p>
+          <p>Home &gt; Supplements &gt; NAD+</p>
         </div>
 
         {/* Hero Section - Full Background Carousel */}
@@ -182,6 +193,9 @@ function App() {
               <div style={{marginTop: '20px'}}>
                 <button className="btn btn-success" onClick={handleBuyNow}>
                   BUY NOW
+                </button>
+                <button className="btn btn-primary" onClick={() => setShowSubscription(true)}>
+                  SUBSCRIBE & SAVE
                 </button>
                 <button className="btn btn-secondary" onClick={handleLearnMore}>
                   LEARN MORE
@@ -510,6 +524,69 @@ function App() {
             <button className="btn btn-success" onClick={handleBuyNow}>
               BUY NOW - $49.99
             </button>
+            <button className="btn btn-primary" onClick={() => setShowSubscription(true)} style={{marginLeft: '10px'}}>
+              SUBSCRIBE & SAVE UP TO 30%
+            </button>
+          </div>
+        </div>
+
+        {/* Subscription Benefits Section */}
+        <div className="wireframe-box">
+          <h2>Why Choose Subscription?</h2>
+          <div style={{textAlign: 'center', padding: '40px 20px'}}>
+            <div style={{fontSize: '4rem', marginBottom: '20px'}}>💳</div>
+            <h3 style={{color: '#333', marginBottom: '15px'}}>Save More with Subscription Plans</h3>
+            <p style={{color: '#666', marginBottom: '30px', fontSize: '1.1rem'}}>
+              Get up to 30% savings, free shipping, and exclusive benefits with our flexible subscription options.
+            </p>
+            <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '30px', marginBottom: '40px'}}>
+              <div style={{padding: '20px', background: '#f8f9fa', borderRadius: '15px'}}>
+                <div style={{fontSize: '2.5rem', marginBottom: '10px'}}>💰</div>
+                <h4 style={{color: '#333', marginBottom: '10px'}}>Save Up to 30%</h4>
+                <p style={{color: '#666', fontSize: '0.9rem'}}>Significant savings compared to one-time purchases</p>
+              </div>
+              <div style={{padding: '20px', background: '#f8f9fa', borderRadius: '15px'}}>
+                <div style={{fontSize: '2.5rem', marginBottom: '10px'}}>🚚</div>
+                <h4 style={{color: '#333', marginBottom: '10px'}}>Free Shipping</h4>
+                <p style={{color: '#666', fontSize: '0.9rem'}}>Free shipping on all subscription orders</p>
+              </div>
+              <div style={{padding: '20px', background: '#f8f9fa', borderRadius: '15px'}}>
+                <div style={{fontSize: '2.5rem', marginBottom: '10px'}}>🔄</div>
+                <h4 style={{color: '#333', marginBottom: '10px'}}>Flexible & Convenient</h4>
+                <p style={{color: '#666', fontSize: '0.9rem'}}>Skip, pause, or cancel anytime with no penalties</p>
+              </div>
+              <div style={{padding: '20px', background: '#f8f9fa', borderRadius: '15px'}}>
+                <div style={{fontSize: '2.5rem', marginBottom: '10px'}}>🎁</div>
+                <h4 style={{color: '#333', marginBottom: '10px'}}>Exclusive Perks</h4>
+                <p style={{color: '#666', fontSize: '0.9rem'}}>Access to exclusive content and early releases</p>
+              </div>
+            </div>
+            <button 
+              className="btn btn-primary" 
+              onClick={() => setShowSubscription(true)}
+              style={{
+                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                color: 'white',
+                border: 'none',
+                padding: '15px 40px',
+                borderRadius: '25px',
+                fontSize: '1.1rem',
+                fontWeight: '600',
+                cursor: 'pointer',
+                boxShadow: '0 4px 15px rgba(102, 126, 234, 0.3)',
+                transition: 'all 0.3s ease'
+              }}
+              onMouseEnter={(e) => {
+                e.target.style.transform = 'translateY(-2px)';
+                e.target.style.boxShadow = '0 6px 20px rgba(102, 126, 234, 0.4)';
+              }}
+              onMouseLeave={(e) => {
+                e.target.style.transform = 'translateY(0)';
+                e.target.style.boxShadow = '0 4px 15px rgba(102, 126, 234, 0.3)';
+              }}
+            >
+              View Subscription Plans
+            </button>
           </div>
         </div>
 
@@ -520,6 +597,9 @@ function App() {
             <h3>Ready to Experience the NAD+ Difference?</h3>
             <button className="btn btn-success" onClick={handleBuyNow} style={{margin: '20px'}}>
               BUY NOW - $49.99
+            </button>
+            <button className="btn btn-primary" onClick={() => setShowSubscription(true)} style={{margin: '20px'}}>
+              SUBSCRIBE & SAVE UP TO 30%
             </button>
             <div style={{marginTop: '30px'}}>
               <p>Stay updated with the latest research and exclusive offers:</p>
@@ -588,6 +668,14 @@ function App() {
         <HealthQuiz 
           onComplete={handleQuizComplete}
           onClose={handleQuizClose}
+        />
+      )}
+
+      {/* Subscription Plan */}
+      {showSubscription && (
+        <SubscriptionPlan 
+          onSubscribe={handleSubscriptionSubscribe}
+          onClose={handleSubscriptionClose}
         />
       )}
     </div>
